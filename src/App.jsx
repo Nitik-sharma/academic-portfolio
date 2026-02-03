@@ -9,6 +9,7 @@ import Tools from './pages/Tools'
 import Publications from './pages/Publications'
 import Teaching from './pages/Teaching'
 import Contact from './pages/Contact'
+import Navbar from './components/Navbar';
 
 
 function App() {
@@ -22,6 +23,7 @@ function App() {
       transition={{ duration: 0.5 }}
       className=' min-h-screen'
     >
+      <Navbar/>
       <Routes location={location}>
         <Route path='/' element={<Home />} />
         <Route path='/research' element={<Research/>}/>
