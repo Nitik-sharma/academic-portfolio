@@ -81,10 +81,10 @@ function Home() {
       <h1 className=" lg:text-6xl text-2xl font-serif mt-6 mb-4 text-[#6b1e2b] text-center">
         Featured Highlights
       </h1>
-      <div className=" max-w-7xl max-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+      <div className=" max-w-7xl max-auto grid grid-cols-1 lg:grid-cols-2 gap-5 items-center">
         {/* left div */}
 
-        <div className=" mx-auto  text-start bg-white px-6 py-3 roundeed-lg shadow-2xl">
+        <div className=" mx-auto  text-start bg-white px-6 py-3 rounded-3xl shadow-2xl">
           <h3 className="text-[#6b1e2b] font-sans  text-md ">
             LATEST PUBLICATION
           </h3>
@@ -104,7 +104,7 @@ function Home() {
         </div>
 
         {/* right div */}
-        <div className=" mx-auto  text-start bg-white px-6 py-3 roundeed-lg shadow-2xl">
+        <div className=" mx-auto  text-start bg-white px-5 py-3 rounded-3xl shadow-xl">
           <h3 className="text-[#6b1e2b] font-sans  text-md ">
             CURRENT RESEARCH
           </h3>
