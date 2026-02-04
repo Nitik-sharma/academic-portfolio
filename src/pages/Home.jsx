@@ -78,7 +78,7 @@ function Home() {
       </div>
 
       {/* Middel part */}
-      <h1 className=" text-6xl font-serif mt-6 mb-4 text-[#6b1e2b] text-center">
+      <h1 className=" lg:text-6xl text-2xl font-serif mt-6 mb-4 text-[#6b1e2b] text-center">
         Featured Highlights
       </h1>
       <div className=" max-w-7xl max-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
